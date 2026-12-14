@@ -1,6 +1,6 @@
-# Compositor: Claude and ChatGPT in Adobe InDesign, Photoshop, Illustrator and After Effects
+# Compositor: a Claude connector and MCP server for Adobe InDesign, Photoshop, Illustrator and After Effects
 
-Compositor is an Adobe extension and a local **MCP server** that lets **Claude** or **ChatGPT** work in the document you have open in **Adobe InDesign**, **Photoshop**, **Illustrator** or **After Effects**. You ask in plain language; the AI reads the document and edits it with real paragraph styles, swatches, tables, layers and keyframes. Nothing is flattened or pasted as an image, and every change is one undo step.
+Compositor is an Adobe extension and a local **MCP server** (a **Claude connector** for desktop Adobe apps) that lets **Claude** or **ChatGPT** work in the document you have open in **Adobe InDesign**, **Photoshop**, **Illustrator** or **After Effects**. You ask in plain language; the AI reads the document and edits it with real paragraph styles, swatches, tables, layers and keyframes. Nothing is flattened or pasted as an image, and every change is one undo step.
 
 ![Compositor: Claude working in Adobe InDesign, Photoshop, Illustrator and After Effects](https://www.lingway.io/images/products/hero-compositor.webp)
 
@@ -52,6 +52,30 @@ Step-by-step guides with screenshots: [Claude in InDesign](https://www.lingway.i
 - *"Replace every 'Tel.' followed by a number with 'Phone:' using GREP, and show me the count first."*
 
 Asking for a review before a fix is a good habit: you see what the AI intends, then let it act.
+
+## Compositor, Adobe's Claude connector or Sidekick?
+
+Three tools bring Claude to Adobe InDesign, and they do different jobs. We make Compositor, so check the other two on their own pages too.
+
+| | Compositor | Adobe for creativity | Sidekick for InDesign |
+| --- | --- | --- | --- |
+| Made by | Lingway | Adobe | East Pole |
+| Works on | The documents open in your desktop apps | Adobe's own tools, run from the Claude chat | The document open in desktop InDesign |
+| Adobe apps | InDesign, Photoshop, Illustrator, After Effects | Tools from Photoshop, Illustrator, Firefly, Express, Premiere, Lightroom, InDesign and Stock | InDesign |
+| AI apps | Claude Desktop, ChatGPT desktop app, Cursor, VS Code, other MCP apps | Claude | Claude, ChatGPT, Cursor and other MCP apps |
+| Price | $20 a year | A Claude account; an Adobe sign-in adds tools and higher limits | Free for 30 days, then $9.95 a month |
+
+**Adobe for creativity** is Adobe's own connector: use it to generate and edit assets from a chat. **Compositor and Sidekick** connect Claude to the desktop app instead, so the AI works in the layout you already have open, with your paragraph styles and swatches. Sidekick covers InDesign alone, billed monthly. Compositor also works in Photoshop, Illustrator and After Effects, for a yearly price.
+
+## FAQ
+
+**Is there an MCP server for Adobe InDesign?** Yes. Compositor's connector is a standard MCP server for InDesign (and Photoshop, Illustrator and After Effects). Claude Desktop installs it in one click from the panel; ChatGPT, Cursor and VS Code add it as a local (STDIO) MCP server.
+
+**Can Claude connect to InDesign?** Yes, through Claude Desktop. The web version of Claude can't reach a desktop app, so it can't edit your open document.
+
+**Does my document go to a Lingway server?** No. The connector talks only to the panel on `127.0.0.1`. What the AI reads goes to your AI provider as part of your conversation.
+
+**Do I need an API key?** No. Compositor uses the Claude or ChatGPT account you already have.
 
 ## Limits
 
