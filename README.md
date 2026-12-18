@@ -4,7 +4,7 @@ Compositor is an Adobe extension and a local **MCP server** (a **Claude connecto
 
 ![Compositor: Claude working in Adobe InDesign, Photoshop, Illustrator and After Effects](https://www.lingway.io/images/products/hero-compositor.webp)
 
-**[Product page and download](https://www.lingway.io/products/compositor?utm_source=github)** · [Claude in InDesign: setup guide](https://www.lingway.io/blog/use-claude-in-adobe-indesign?utm_source=github) · [ChatGPT in InDesign: setup guide](https://www.lingway.io/blog/chatgpt-in-adobe-indesign?utm_source=github)
+**[Get it on Adobe Exchange](https://exchange.adobe.com/apps/cc/206346/compositor)** · [Product page](https://www.lingway.io/products/compositor?utm_source=github) · [Claude in InDesign: setup guide](https://www.lingway.io/blog/use-claude-in-adobe-indesign?utm_source=github) · [ChatGPT in InDesign: setup guide](https://www.lingway.io/blog/chatgpt-in-adobe-indesign?utm_source=github)
 
 This repository holds the documentation, example requests and the issue tracker. Compositor itself is a commercial extension by [Lingway](https://www.lingway.io/?utm_source=github).
 
@@ -34,7 +34,7 @@ This repository holds the documentation, example requests and the issue tracker.
 
 ## Setup
 
-1. **Install the panel** and open it in **Window > Extensions > Compositor** (Photoshop: **Extensions (legacy)**).
+1. **Install the panel**: get it on [Adobe Exchange](https://exchange.adobe.com/apps/cc/206346/compositor) and Creative Cloud installs it. Open it in **Window > Extensions > Compositor** (Photoshop: **Extensions (legacy)**).
 2. **Connect your AI app.**
    - **Claude Desktop**: click **Connect Claude**, then **Install** in Claude's dialog. The panel switches to **Connected** by itself.
    - **ChatGPT desktop app**: in **Settings**, add a custom **MCP server** of type **STDIO** and paste the name, command and argument the panel shows.
@@ -85,7 +85,7 @@ Three tools bring Claude to Adobe InDesign, and they do different jobs. We make 
 
 ## Price
 
-$20 a year, with every update during the year: [get Compositor](https://www.lingway.io/products/compositor?utm_source=github).
+$20 a year, with every update during the year, on [Adobe Exchange](https://exchange.adobe.com/apps/cc/206346/compositor) (Creative Cloud installs it for you) or as a download from the [product page](https://www.lingway.io/products/compositor?utm_source=github).
 
 ## Support
 
