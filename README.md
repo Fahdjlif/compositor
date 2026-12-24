@@ -18,6 +18,54 @@ This repository holds the documentation, example requests and the issue tracker.
 - **It checks its own work**: the AI can look at a picture of the page, artboard or frame it just changed and correct it before it answers.
 - **One request, several apps**: one conversation can take a brand from an Illustrator logo to an InDesign flyer and a Photoshop post.
 
+## What the AI can do in each app
+
+Every tool is a fixed, tested action. The AI picks tools and fills in their settings; it never writes a script.
+
+### InDesign (32 tools)
+
+| Area | What the AI can do |
+| --- | --- |
+| Reading | Document overview, page items, selection, text, fonts, a picture of any page |
+| Text | Create text frames, set and format text, find and replace, including GREP |
+| Styles | Create and update paragraph styles, create character and object styles, apply them |
+| Colour and shapes | Create swatches and shapes, update items, text wrap, align and distribute |
+| Tables | Create, read and update tables |
+| Images | Place images by path, list links, relink missing files |
+| Pages | Add pages, apply parent pages, create a new document |
+| Output | Preflight, export a PDF |
+
+Guide: [how to use Claude in Adobe InDesign](https://www.lingway.io/blog/use-claude-in-adobe-indesign?utm_source=github).
+
+### Photoshop (15 tools)
+
+| Area | What the AI can do |
+| --- | --- |
+| Reading | Document overview, layers, fonts, a picture of the document |
+| Documents | Create a document at the size you ask for |
+| Layers | Text, shape, solid colour and gradient fill, and adjustment layers; update, group and delete layers |
+| Text | Set and format text, find and replace across text layers |
+| Effects | Layer effects such as a drop shadow, blur |
+
+It builds editable layers. It does not paint, retouch or generate pixels. Guide: [how to use Claude in Adobe Photoshop](https://www.lingway.io/blog/use-claude-in-photoshop?utm_source=github).
+
+### Illustrator (15 tools)
+
+| Area | What the AI can do |
+| --- | --- |
+| Reading | Document overview, items, selection, fonts, a picture of the artboard |
+| Drawing | Rectangles, ellipses and other shapes, with fills and strokes |
+| Type | Create and update text, find and replace |
+| Colour and styles | Create swatches and paragraph styles |
+| Arranging | Update items (size, position, stacking order), group, delete |
+| Artboards | Add artboards |
+
+It can't convert type to outlines, use the Pathfinder or rename artboards. Guide: [Claude in Adobe Illustrator](https://www.lingway.io/blog/use-claude-in-illustrator?utm_source=github).
+
+### After Effects (15 tools)
+
+Create compositions, text and shape layers, set keyframes, apply effects and expressions, and look at a frame at a given time. Guide: [one brief across four Adobe apps](https://www.lingway.io/blog/ai-design-across-adobe-apps?utm_source=github).
+
 ## Safety
 
 - The AI never sends code. It calls a fixed set of tested tools, and a step that fails is rolled back.
@@ -41,7 +89,7 @@ This repository holds the documentation, example requests and the issue tracker.
    - **Cursor, VS Code and others**: the panel prepares the setup or gives one command line.
 3. **Ask in plain language.**
 
-Step-by-step guides with screenshots: [Claude in InDesign](https://www.lingway.io/blog/use-claude-in-adobe-indesign?utm_source=github) · [ChatGPT in InDesign](https://www.lingway.io/blog/chatgpt-in-adobe-indesign?utm_source=github) · [Claude in Photoshop, Illustrator and After Effects](https://www.lingway.io/blog/ai-design-across-adobe-apps?utm_source=github)
+Step-by-step guides with screenshots: [Claude in InDesign](https://www.lingway.io/blog/use-claude-in-adobe-indesign?utm_source=github) · [ChatGPT in InDesign](https://www.lingway.io/blog/chatgpt-in-adobe-indesign?utm_source=github) · [Claude in Photoshop](https://www.lingway.io/blog/use-claude-in-photoshop?utm_source=github) · [Claude in Illustrator](https://www.lingway.io/blog/use-claude-in-illustrator?utm_source=github) · [One brief across four apps](https://www.lingway.io/blog/ai-design-across-adobe-apps?utm_source=github)
 
 ## Example requests
 
@@ -53,23 +101,29 @@ Step-by-step guides with screenshots: [Claude in InDesign](https://www.lingway.i
 
 Asking for a review before a fix is a good habit: you see what the AI intends, then let it act.
 
-## Compositor, Adobe's Claude connector or Sidekick?
+## Compositor and the alternatives
 
-Three tools bring Claude to Adobe InDesign, and they do different jobs. We make Compositor, so check the other two on their own pages too.
+Several tools connect Claude or ChatGPT to Adobe apps, and they do different jobs. The facts below come from each one's own page on 24 December 2026. We make Compositor and haven't tested the others, so read their pages too.
 
-| | Compositor | Adobe for creativity | Sidekick for InDesign |
-| --- | --- | --- | --- |
-| Made by | Lingway | Adobe | East Pole |
-| Works on | The documents open in your desktop apps | Adobe's own tools, run from the Claude chat | The document open in desktop InDesign |
-| Adobe apps | InDesign, Photoshop, Illustrator, After Effects | Tools from Photoshop, Illustrator, Firefly, Express, Premiere, Lightroom, InDesign and Stock | InDesign |
-| AI apps | Claude Desktop, ChatGPT desktop app, Cursor, VS Code, other MCP apps | Claude | Claude, ChatGPT, Cursor and other MCP apps |
-| Price | $20 a year | A Claude account; an Adobe sign-in adds tools and higher limits | Free for 30 days, then $9.95 a month |
+| | Made by | Works on | AI apps | Price |
+| --- | --- | --- | --- | --- |
+| **Compositor** | Lingway | The document open in InDesign, Photoshop, Illustrator or After Effects | Claude Desktop, ChatGPT desktop app, Cursor, VS Code, other MCP apps | $20 a year for the four apps |
+| **Sidekick for InDesign** | East Pole | The document open in desktop InDesign | Claude, ChatGPT, Cursor and other MCP apps | Free for 30 days, then $9.95 a month |
+| **Duet for InDesign** | Duet | The document open in desktop InDesign | Claude Desktop | $9.50 a month |
+| **Sekondo** | Sekondo | The document open in InDesign, Photoshop, Illustrator, After Effects, Premiere or Lightroom Classic | Claude, ChatGPT and Gemini desktop apps | $9.95 a month per app, with a free trial |
+| **Adobe for Claude** | Adobe | Files you upload to the chat, and your Creative Cloud assets | Claude on the web, the Claude desktop app and Claude Code | No price listed: free and paid Claude plans |
+| **MCP server in Illustrator (Beta)** | Adobe | The active document in the Illustrator (Beta) app | Cursor, Claude Code, Codex and other AI tools | Part of Illustrator (Beta), for testing |
+| **Open-source MCP servers** | Independent developers | The desktop app, set up by you with Node.js or Python | Depends on the server | Free |
 
-**Adobe for creativity** is Adobe's own connector: use it to generate and edit assets from a chat. **Compositor and Sidekick** connect Claude to the desktop app instead, so the AI works in the layout you already have open, with your paragraph styles and swatches. Sidekick covers InDesign alone, billed monthly. Compositor also works in Photoshop, Illustrator and After Effects, for a yearly price.
+**Adobe for Claude** (launched in April 2026 as Adobe for creativity) is Adobe's own connector. It works on files you upload to the chat: use it to edit images, review PDFs and make designs from Adobe Express templates. **Compositor, Sidekick, Duet and Sekondo** connect the AI to the desktop app instead, so it works in the document you already have open, with your paragraph styles, swatches and layers. Sidekick and Duet cover InDesign alone, and Sekondo sells each app as its own monthly subscription. Compositor covers four apps for one yearly price, and its AI never sends code.
+
+Compared per app: [InDesign](https://www.lingway.io/blog/use-claude-in-adobe-indesign?utm_source=github#compositor-adobes-claude-connector-or-sidekick) · [Photoshop](https://www.lingway.io/blog/use-claude-in-photoshop?utm_source=github#compositor-and-the-other-ways-to-use-claude-in-photoshop) · [Illustrator](https://www.lingway.io/blog/use-claude-in-illustrator?utm_source=github#compositor-and-the-other-ways-to-use-claude-in-illustrator)
 
 ## FAQ
 
 **Is there an MCP server for Adobe InDesign?** Yes. Compositor's connector is a standard MCP server for InDesign (and Photoshop, Illustrator and After Effects). Claude Desktop installs it in one click from the panel; ChatGPT, Cursor and VS Code add it as a local (STDIO) MCP server.
+
+**Is there an MCP server for Photoshop or Illustrator?** Yes. The same Compositor connector serves Photoshop (15 tools), Illustrator (15 tools) and After Effects (15 tools), with the same panel in each app.
 
 **Can Claude connect to InDesign?** Yes, through Claude Desktop. The web version of Claude can't reach a desktop app, so it can't edit your open document.
 
